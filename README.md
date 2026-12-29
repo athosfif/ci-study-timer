@@ -6,3 +6,5 @@ Run `node --test` and serve the site with `python3 -m http.server 8080 --directo
 Pull requests run syntax and timer tests. Successful main builds publish only the site directory to GitHub Pages.
 
 Developed with OpenAI Codex assistance for the UI, logic, tests and workflow.
+
+[Try the published timer](https://athosfif.github.io/ci-study-timer/)
