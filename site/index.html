@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intervalo · Foco</title>
+<style>
+body{margin:0;background:#112d2b;color:#fdf7de;font:1rem system-ui;display:grid;place-items:center;min-height:100svh;text-align:center}
+h1{font:italic 2rem Georgia}time{display:block;font:clamp(4rem,19vw,10rem) Georgia;font-variant-numeric:tabular-nums}
+button{background:none;color:inherit;border:1px solid #97bdaf;border-radius:2rem;padding:.8rem 1.3rem;font:inherit;cursor:pointer;margin:.3rem}button:first-of-type{background:#ccf592;color:#112d2b}
+progress{display:block;width:90%;margin:1rem auto 2rem;accent-color:#ccf592}
+</style>
+<main><h1>Hora de estudar</h1><time>25:00</time><progress max="1500" value="0" aria-label="Tempo estudado"></progress>
+<button id="toggle">Iniciar</button><button id="reset">Reiniciar</button>
+<p role="status">25 minutos de foco</p></main>
+<script type="module" src="./app.mjs"></script>
+</html>
